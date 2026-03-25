@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "DevTools.run - Quick Developer Tools",
+  "version": "1.0.0",
+  "description": "50+ developer tools in your browser. JSON formatter, Base64, hash, regex, color converter, UUID, timestamps, and more. All in one click.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+D"
+      }
+    }
+  }
+}
